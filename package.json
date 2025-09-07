@@ -1,0 +1,69 @@
+{
+  "name": "pdlis-desktop",
+  "version": "1.0.0",
+  "productName": "PDLIS Desktop",
+  "description": "A desktop wrapper for the PDLIS web app.",
+  "main": "main.js",
+  "author": "CTG",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "pack": "electron-builder --dir",
+    "make": "electron-builder -w",
+    "make:win": "electron-builder -w",
+    "make:mac": "electron-builder -m",
+    "make:linux": "electron-builder -l"
+  },
+  "dependencies": {
+    "electron-updater": "^6.3.9"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.ctg.pdlis",
+    "files": [
+      "**/*",
+      "!node_modules/.cache/**"
+    ],
+    "asar": true,
+    "directories": {
+      "buildResources": "build"
+    },
+    "win": {
+      "target": [
+        "nsis",
+        "zip"
+      ],
+      "icon": "build/icon.ico",
+      "publisherName": "CTG"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "PDLIS Desktop"
+    },
+    "mac": {
+      "target": [
+        "dmg",
+        "zip"
+      ],
+      "icon": "build/icon.icns"
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "icon": "build"
+    },
+    "extraMetadata": {
+      "version": "1.0.0"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PDLIS Desktop – Offline</title>
+  <style>
+    html,body{height:100%;margin:0;background:#0b1b2b;color:#e5f0ff;font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif;}
+    .wrap{display:flex;align-items:center;justify-content:center;flex-direction:column;height:100%;gap:16px;padding:20px;text-align:center}
+    a.button{display:inline-block;padding:10px 14px;border-radius:10px;background:#1f6feb;color:#fff;text-decoration:none}
+    .tip{opacity:.85}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>You're offline or the server is unreachable.</h1>
+    <p class="tip">Check your internet connection, firewall, or ask the admin about server status.</p>
+    <a class="button" href="#" onclick="location.reload()">Retry</a>
+  </div>
+</body>
+</html>
